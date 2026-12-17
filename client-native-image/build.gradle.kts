@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.4.20"
+    kotlin("jvm") version "2.5.0"
     application
     id("org.graalvm.buildtools.native") version "0.11.3"
 }
@@ -35,8 +35,8 @@ repositories {
 }
 
 dependencies {
-    implementation("io.ktor:ktor-client-apache:3.6.2")
-    implementation("io.ktor:ktor-client-cio:3.6.2")
+    implementation("io.ktor:ktor-client-apache:3.6.3")
+    implementation("io.ktor:ktor-client-cio:3.6.3")
     testImplementation(kotlin("test"))
 }
 
