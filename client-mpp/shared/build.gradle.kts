@@ -10,7 +10,6 @@ kotlin {
         iosX64(),
         iosArm64(),
         iosSimulatorArm64(),
-        macosX64(),
         macosArm64()
     ).forEach { iosTarget ->
         iosTarget.binaries.framework {
@@ -19,7 +18,7 @@ kotlin {
         }
     }
 
-    js(IR) {
+    js {
         browser()
     }
 
